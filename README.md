@@ -45,3 +45,11 @@ Chatbot sentiment understanding
 Market research and trend analysis
 
 Overall, this task allowed me to explore practical NLP concepts, build a complete machine-learning pipeline, apply real-world dataset processing, and generate meaningful insights using visualization and evaluation tools. It strengthened my understanding of Python, machine learning, and data analysis, making it highly valuable for future AI and data science projects.
+
+#OUTPUT :
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/c15d3bcb-d346-4dde-b8a3-b8367e32fdba" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/700b236f-5249-4d95-b7c4-70380cf990aa" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/a39eb148-3ef8-4fbd-8271-6d63e604c467" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/f023ccdc-0ddd-40b9-8fd9-d6ef17275ef0" />
