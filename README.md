@@ -1,16 +1,5 @@
 # SENTIMENT-ANALYSIS-WITH-NLP
 
-*COMPANY*: CODTECH IT SOLUTIONS
-
-*NAME*: JEEVAN VARMA
-
-*INTERN ID*: CT04DR2749
-
-*DOMAIN*: MACHINE LEARNING
-
-*DURATION*: 4 WEEKS
-
-*MENTOR*: NEELA SANTOSH
 
 ##Among the most often used uses of Natural Language Processing (NLP) and Machine Learning is sentiment analysis. Using a genuine Amazon consumer product review database, I completed a thorough end-to-end sentiment analysis assignment during this internship. The goal of the assignment was to use TF-IDF vectorization to extract significant features from textual reviews, develop a machine-learning model utilizing Logistic Regression, and determine whether each review had favorable or negative sentiment. This assignment shows my knowledge of text preparation, natural language processing pipelines, model creation, and evaluation indicators. 
  
